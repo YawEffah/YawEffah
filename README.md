@@ -5,11 +5,13 @@
 ---
 
 ## 🌟 About Me
-I'm a results-driven software engineer with **3+ years of experience** building full-stack systems, scalable backend services and APIs, and AI-powered tools that help businesses run more efficiently in production.
+I’m a results-driven software engineer with hands-on experience building full-stack systems, scalable backend services & APIs, and AI-powered tools to help businesses drive success and efficiency in production environments.
+My greatest strengths are adaptability and collaboration. I adjust quickly to new environments, technologies, workflows and teams. And I have the skills to design and develop systems that bring new technology products to a successful launch.
+I like to explore how to leverage AI and automation to solve real-world problems.
 
-- 🌐 **Full-Stack Development** (Django, Next.js, React, REST APIs)
+- 🌐 **Full-Stack Development** (Backend Services, APIs, Database Design)
 - ⚙️ **CI/CD & Automation** (pipeline design, deployment reliability)
-- 🤖 **AI-Powered Tools** (transcription assistants, help desk chatbots)
+- 🤖 **AI-Powered Tools** (Coding Agents and AI-Assisted Engineering)
 - ☁️ **Cloud Computing** (AWS Certified Cloud Practitioner)
 - 🔒 **Cybersecurity** (ISC² Certified in Cybersecurity)
 
